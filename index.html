@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Знамёна эпохи — стратегия в реальном времени для Android</title>
+<meta name="description" content="Знамёна эпохи — изометрическая стратегия в реальном времени про войны XVIII века. Описание, цены внутриигровых покупок, оплата, возврат, публичная оферта.">
+<style>
+  :root{--bg:#14110d;--panel:#1f1a13;--line:#3b3022;--gold:#d9b25a;--text:#e8e0d0;--dim:#a99f8c;--accent:#8c2f27}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 Georgia,"Times New Roman",serif}
+  a{color:var(--gold)}
+  header{background:linear-gradient(180deg,#2a2016,#14110d);border-bottom:1px solid var(--line);text-align:center;padding:48px 20px 36px}
+  header h1{margin:0;font-size:clamp(34px,7vw,60px);letter-spacing:.08em;color:var(--gold);text-transform:uppercase}
+  header p{margin:10px auto 0;max-width:680px;color:var(--dim);font-size:19px}
+  nav{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margin-top:22px;font-size:15px}
+  main{max-width:900px;margin:0 auto;padding:10px 20px 60px}
+  section{margin-top:44px}
+  h2{color:var(--gold);font-size:28px;border-bottom:1px solid var(--line);padding-bottom:8px}
+  h3{color:var(--gold);font-size:19px;margin:26px 0 6px}
+  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:22px 0}
+  .shots img{width:100%;border:1px solid var(--line);border-radius:6px;display:block}
+  table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--panel)}
+  th,td{padding:10px 12px;border:1px solid var(--line);text-align:left;vertical-align:top;font-size:16px}
+  th{color:var(--gold);background:#261f16}
+  td.p{white-space:nowrap;text-align:right}
+  .note{color:var(--dim);font-size:15px}
+  .fill{background:#e8c547;color:#201a08;padding:0 5px;border-radius:3px;font-weight:bold}
+  ol.offer{padding-left:0;list-style:none;counter-reset:s}
+  ol.offer>li{counter-increment:s;margin:18px 0}
+  ol.offer>li>b::before{content:counter(s)". "}
+  ol.offer ol{list-style:none;counter-reset:ss;padding-left:0;margin:6px 0 0}
+  ol.offer ol li{counter-increment:ss;margin:6px 0}
+  ol.offer ol li::before{content:counter(s)"."counter(ss)". ";color:var(--dim)}
+  footer{border-top:1px solid var(--line);text-align:center;color:var(--dim);font-size:14px;padding:26px 20px}
+  .en{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px 20px 16px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Знамёна эпохи</h1>
+  <p>Изометрическая стратегия в реальном времени про войны XVIII века для Android. Стройте лагерь, обучайте батальоны, ведите их в бой под знамёнами четырёх держав.</p>
+  <nav>
+    <a href="#game">Об игре</a>
+    <a href="#shop">Цены</a>
+    <a href="#pay">Оплата и получение</a>
+    <a href="#refund">Возврат</a>
+    <a href="#contacts">Контакты</a>
+    <a href="#offer">Публичная оферта</a>
+    <a href="#privacy">Конфиденциальность</a>
+    <a href="#english">English</a>
+  </nav>
+</header>
+
+<main>
+
+<section id="game">
+  <h2>Об игре</h2>
+  <p>«Знамёна эпохи» — стратегия в реальном времени в духе классических RTS. Вы добываете еду, дерево, камень, золото, железо и уголь, строите дома, казармы, конюшни и башни, исследуете технологии и ведёте в бой батальоны мушкетёров, гренадер, кавалерию и полевые орудия.</p>
+  <ul>
+    <li>Четыре державы со своими особенностями: Гетманщина, Пруссия, Франция, Россия.</li>
+    <li>Кампания из обучения и семи заданий; быстрые схватки против ИИ на разных картах.</li>
+    <li>Погода и время суток, случайные события, строи и боевой дух бойцов.</li>
+    <li>Музыка и звуки боя, настройка качества графики под слабые и мощные телефоны.</li>
+    <li>Игра полностью проходится бесплатно. Покупки не обязательны и действуют только в режиме «Новая схватка»: кампания и задания не затрагиваются.</li>
+  </ul>
+  <div class="shots">
+    <img src="img/shot1.jpg" alt="Поле боя в игре «Знамёна эпохи»" loading="lazy">
+    <img src="img/shot2.jpg" alt="Событие: найдена казна" loading="lazy">
+    <img src="img/shot3.jpg" alt="Экран «Лавка»" loading="lazy">
+  </div>
+</section>
+
+<section id="shop">
+  <h2>Цены на внутриигровые покупки</h2>
+  <p>Все цены указаны в российских рублях, НДС не облагается (<span class="fill">уточните у бухгалтера: самозанятые НДС не платят</span>). Это цифровые товары внутри игры, физической доставки нет.</p>
+  <table>
+    <tr><th>Товар</th><th>Что даёт</th><th>Цена</th></tr>
+    <tr><td>Обоз с припасами</td><td>Сразу +400 еды, дерева, камня и золота в схватке. Не больше 3 за партию.</td><td class="p">99 ₽</td></tr>
+    <tr><td>Пять обозов</td><td>Пять обозов с припасами со скидкой.</td><td class="p">399 ₽</td></tr>
+    <tr><td>Подкрепление</td><td>Батальон мушкетёров у ратуши бесплатно. Не больше 2 за партию.</td><td class="p">149 ₽</td></tr>
+    <tr><td>Три подкрепления</td><td>Три батальона мушкетёров со скидкой.</td><td class="p">349 ₽</td></tr>
+    <tr><td>Интендант</td><td>Навсегда: стартовые ресурсы в схватке +25%.</td><td class="p">299 ₽</td></tr>
+    <tr><td>Вербовщик</td><td>Навсегда: наём юнитов дешевле на 10%.</td><td class="p">349 ₽</td></tr>
+    <tr><td>Расширенный лагерь</td><td>Навсегда: +20 мест населения с начала схватки.</td><td class="p">249 ₽</td></tr>
+    <tr><td>Без рекламы</td><td>Навсегда убирает рекламную полосу. Награды за просмотр остаются по желанию.</td><td class="p">249 ₽</td></tr>
+  </table>
+  <p class="note">Цены в игре подтягиваются с сервера и могут быть изменены; перед оплатой в игре и на странице платёжного сервиса всегда показана итоговая сумма.</p>
+</section>
+
+<section id="pay">
+  <h2>Оплата и получение товара</h2>
+  <ol>
+    <li>В игре откройте «Лавка», выберите товар и нажмите «Оплатить».</li>
+    <li>Откроется страница платёжного сервиса Robokassa. Оплатить можно банковской картой или через СБП.</li>
+    <li>После оплаты вернитесь в игру. Покупка зачисляется автоматически, обычно в течение минуты (в крайнем случае до нескольких минут). Ничего вводить не нужно.</li>
+    <li>Расходуемые товары (обозы, подкрепления) появляются в «Запасах» в новой схватке, постоянные улучшения начинают действовать сразу.</li>
+  </ol>
+  <p>Данные банковской карты вводятся только на защищённой странице платёжного сервиса. Разработчик их не получает и не хранит.</p>
+  <h3>Код восстановления</h3>
+  <p>Каждой установке игры присваивается случайный код вида XXXX-XXXX-XXXX-XXXX (показан в «Лавке»). Сохраните его: если вы смените телефон или переустановите игру, введите код через «Ввести код» или нажмите «Восстановить», и постоянные покупки вернутся.</p>
+</section>
+
+<section id="refund">
+  <h2>Возврат и отказ от покупки</h2>
+  <p>Товары — цифровые, зачисляются в игру сразу после оплаты, поэтому после зачисления и использования возврат, как правило, не предусмотрен. Мы вернём деньги полностью в следующих случаях:</p>
+  <ul>
+    <li>оплата прошла, но товар не был зачислен в течение 24 часов и мы не смогли устранить причину;</li>
+    <li>оплата списана дважды или по ошибке за один и тот же заказ;</li>
+    <li>товар не соответствует описанию на этой странице и в игре.</li>
+  </ul>
+  <p>Чтобы получить возврат, напишите на <a href="mailto:feliks098@gmail.com">feliks098@gmail.com</a>: укажите дату и сумму платежа, название товара и код восстановления из «Лавки» (по возможности приложите чек или скриншот платежа). Мы ответим в течение 3 рабочих дней. Деньги возвращаются тем же способом, которым была оплата; срок зачисления зависит от банка и обычно составляет до 10 рабочих дней.</p>
+  <p class="note">Это не ограничивает права потребителя, установленные законодательством РФ.</p>
+</section>
+
+<section id="contacts">
+  <h2>Контакты и реквизиты</h2>
+  <p>
+    Продавец: <span class="fill">ФИО полностью</span>, самозанятый (плательщик налога на профессиональный доход)<br>
+    ИНН: <span class="fill">XXXXXXXXXXXX</span><br>
+    Электронная почта и техническая поддержка: <a href="mailto:feliks098@gmail.com">feliks098@gmail.com</a><br>
+    Адрес: <span class="fill">город, страна (по желанию)</span>
+  </p>
+  <p>Поддержка отвечает на письма в течение 3 рабочих дней.</p>
+</section>
+
+<section id="offer">
+  <h2>Публичная оферта</h2>
+  <p class="note">Редакция от <span class="fill">дата</span>. Текст — шаблон: прочитайте его и при необходимости согласуйте с юристом или бухгалтером.</p>
+  <ol class="offer">
+    <li><b>Общие положения</b>
+      <ol>
+        <li>Настоящий документ является публичной офертой <span class="fill">ФИО полностью</span>, самозанятого, ИНН <span class="fill">XXXXXXXXXXXX</span> (далее — «Продавец»), адресованной любому дееспособному лицу (далее — «Покупатель») о заключении договора купли-продажи цифровых товаров в мобильной игре «Знамёна эпохи» (далее — «Игра») на условиях, изложенных ниже.</li>
+        <li>Акцептом оферты является оплата Покупателем выбранного товара. С момента оплаты договор считается заключённым.</li>
+        <li>Оферта опубликована на странице, где указаны цены и условия, и действует до её отзыва или замены новой редакцией.</li>
+      </ol>
+    </li>
+    <li><b>Предмет договора</b>
+      <ol>
+        <li>Продавец передаёт Покупателю цифровые товары внутри Игры (внутриигровые предметы и улучшения), перечень и описание которых приведены в разделе «Цены на внутриигровые покупки» и в разделе «Лавка» Игры.</li>
+        <li>Цифровой товар не является материальным предметом и не требует физической доставки. Передача состоит в зачислении товара в Игру на устройстве Покупателя или привязанном к нему коде восстановления.</li>
+        <li>Игра распространяется бесплатно; покупки необязательны и не требуются для прохождения Игры.</li>
+      </ol>
+    </li>
+    <li><b>Цена и порядок оплаты</b>
+      <ol>
+        <li>Цены указаны в российских рублях. Итоговая сумма отображается в Игре и на странице платёжного сервиса до оплаты.</li>
+        <li>Оплата принимается через платёжный сервис Robokassa банковской картой или через СБП. При оплате картой иностранного банка конвертацию в рубли выполняет банк Покупателя по своему курсу; возможна комиссия банка.</li>
+        <li>Продавец вправе изменять цены. Изменение не влияет на уже оплаченные заказы.</li>
+        <li>Продавец применяет специальный налоговый режим «Налог на профессиональный доход»; чек формируется в приложении «Мой налог» и отправляется Покупателю.</li>
+      </ol>
+    </li>
+    <li><b>Передача товара</b>
+      <ol>
+        <li>Товар зачисляется автоматически после подтверждения оплаты платёжным сервисом, как правило в течение нескольких минут. Для зачисления устройство должно быть подключено к интернету.</li>
+        <li>Постоянные улучшения привязаны к коду восстановления. Покупатель обязуется сохранить код; Продавец не может восстановить покупки без него.</li>
+        <li>Расходуемые товары (обозы, подкрепления) находятся в «Запасах» и расходуются при использовании в схватке.</li>
+      </ol>
+    </li>
+    <li><b>Возврат</b>
+      <ol>
+        <li>Условия возврата изложены в разделе «Возврат и отказ от покупки» и являются частью оферты.</li>
+        <li>Товар надлежащего качества, который уже зачислен и использован, возврату не подлежит, если иное не предусмотрено законом.</li>
+      </ol>
+    </li>
+    <li><b>Права и обязанности сторон</b>
+      <ol>
+        <li>Продавец обязуется зачислить оплаченный товар и оказывать поддержку по адресу <a href="mailto:feliks098@gmail.com">feliks098@gmail.com</a>.</li>
+        <li>Покупатель обязуется указывать достоверные сведения при обращении в поддержку и не использовать Игру и покупки в противоправных целях, а также не вмешиваться в работу платёжных механизмов и серверов Игры.</li>
+        <li>Продавец вправе отказать в зачислении или вернуть деньги, если оплата получена мошенническим путём, либо если покупка совершена с нарушением настоящих условий.</li>
+      </ol>
+    </li>
+    <li><b>Ответственность</b>
+      <ol>
+        <li>Игра предоставляется «как есть». Продавец не отвечает за сбои на стороне платёжного сервиса, банка, оператора связи и устройства Покупателя, но обязуется содействовать в решении проблем.</li>
+        <li>Совокупная ответственность Продавца ограничена суммой, уплаченной Покупателем за соответствующий товар.</li>
+        <li>Споры решаются путём переговоров; претензии принимаются на электронную почту Продавца и рассматриваются в течение 10 дней. При недостижении согласия спор рассматривается в суде по законодательству РФ.</li>
+      </ol>
+    </li>
+    <li><b>Заключительные положения</b>
+      <ol>
+        <li>Продавец вправе изменять оферту; новая редакция вступает в силу с момента публикации на этой странице.</li>
+        <li>Реквизиты Продавца указаны в разделе «Контакты и реквизиты».</li>
+      </ol>
+    </li>
+  </ol>
+</section>
+
+<section id="privacy">
+  <h2>Конфиденциальность</h2>
+  <p>Игре не нужны ваше имя, телефон или аккаунт. Для покупок используется случайный код восстановления; сервер хранит этот код, перечень купленных товаров и номера заказов. Платёжные данные обрабатывает платёжный сервис Robokassa, Продавец их не получает. Игра может показывать рекламу в главном меню и в «Лавке» (в бою и в кампании рекламы нет). Для получения или удаления связанных с вами данных напишите на <a href="mailto:feliks098@gmail.com">feliks098@gmail.com</a>.</p>
+</section>
+
+<section id="english">
+  <h2>English</h2>
+  <div class="en">
+    <h3>About</h3>
+    <p><b>Banners of an Age</b> (“Знамёна эпохи”) is an isometric real-time strategy game for Android set in 18th-century wars. The game is free to play from start to finish; in-game purchases are optional and apply only to the “New skirmish” mode.</p>
+    <h3>Prices and payment</h3>
+    <p>Prices are set in Russian rubles (see the table above: from 99 ₽ to 399 ₽, roughly US$1–5). Payment is processed by Robokassa by bank card or SBP. If your card is issued abroad, your bank converts the amount from your currency at its own rate and may charge a fee. After paying, return to the game: the purchase is credited automatically, usually within a minute. Items are digital; nothing is shipped.</p>
+    <h3>Refunds</h3>
+    <p>We refund in full if a payment was taken but the item was not credited within 24 hours, if you were charged twice for the same order, or if the item does not match its description. Email <a href="mailto:feliks098@gmail.com">feliks098@gmail.com</a> with the date, the amount, the item name and your recovery code (shown in the in-game Shop). We reply within 3 business days. Credited and used digital items are otherwise non-refundable, without limiting your statutory rights.</p>
+    <h3>Seller</h3>
+    <p><span class="fill">Full name</span>, self-employed (Russian Federation), tax ID <span class="fill">XXXXXXXXXXXX</span>. Support: <a href="mailto:feliks098@gmail.com">feliks098@gmail.com</a>. The Russian text of the public offer above is the binding version.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © <span class="fill">год</span> <span class="fill">ФИО</span> · Знамёна эпохи · <a href="mailto:feliks098@gmail.com">feliks098@gmail.com</a>
+</footer>
+
+</body>
+</html>
